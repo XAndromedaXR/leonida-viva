@@ -49,7 +49,7 @@ powershell -ExecutionPolicy Bypass -File .\INSTALAR-TUDO.ps1 -Pasta "C:\pasta\do
 
 ### Como ligar e desligar as opções
 
-<img align="right" src="imagens/ajustes_en.jpg" width="270" alt="Página Ajustes do app Tempo, com os textos em inglês">
+<img src="imagens/opcoes_en.jpg" width="100%" alt="Página Ajustes do app Tempo, com os textos em inglês">
 
 Tudo pelo celular do jogo:
 
@@ -235,7 +235,7 @@ powershell -ExecutionPolicy Bypass -File .\INSTALAR-TUDO.ps1 -Pasta "C:\path\to\
 
 ### How to turn things on or off
 
-<img align="right" src="imagens/ajustes_en.jpg" width="270" alt="The Settings page of the Weather app">
+<img src="imagens/opcoes_en.jpg" width="100%" alt="The Settings page of the Weather app">
 
 Right on the in-game phone:
 
