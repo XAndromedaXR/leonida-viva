@@ -5,11 +5,10 @@
 ### O mundo do GTA VI, vivo de verdade.
 ### GTA VI's world, truly alive.
 
-[![Versão](https://img.shields.io/github/v/release/XAndromedaXR/leonida-viva?style=for-the-badge&color=0e7c7b&label=vers%C3%A3o)](https://github.com/XAndromedaXR/leonida-viva/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/XAndromedaXR/leonida-viva/total?style=for-the-badge&color=0e7c7b)](https://github.com/XAndromedaXR/leonida-viva/releases)
-[![Discord](https://img.shields.io/badge/Discord-ENTRAR-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/portheon)
+<a href="https://discord.gg/portheon"><img src="imagens/botao_discord.png" width="300" alt="Entrar no Discord: discord.gg/portheon"></a>
+<a href="https://github.com/XAndromedaXR/leonida-viva/releases/latest"><img src="imagens/botao_baixar.png" width="300" alt="Baixar a versão mais nova"></a>
 
-**[⬇️ Baixar / Download](https://github.com/XAndromedaXR/leonida-viva/releases/latest)** · **[💬 Entrar no Discord](https://discord.gg/portheon)** · **[🇺🇸 English](#english)**
+**[🇺🇸 English](#english)** · **[Manual completo](LEIA-ME.md)** · **[O que mudou](MUDANCAS.md)**
 
 </div>
 
