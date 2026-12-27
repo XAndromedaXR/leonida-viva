@@ -27,9 +27,9 @@ Mod para o **modo história do GTA VI** que deixa Leonida viva: clima de verdade
 ### Do que você precisa
 
 - GTA VI **1.0.2.1** no PC
-- Um launcher com **VISE 0.9.5 ou mais novo** (recomendado: 1.1.0)
+- Qualquer launcher com **VISE 0.9.5 ou mais novo** (recomendado: 1.1.0)
 
-Testado no VIctory Suspect 2.4.0 com VISE 1.1.0. Em outros launchers com VISE (Vodka, Tequila, Anachronic, Kelvaroq, Coroq) deve funcionar, mas ainda não foi testado.
+**Feito para todos os launchers com VISE:** VIctory Suspect, Vodka, Tequila, Anachronic, Kelvaroq, Coroq e outros. Foi desenvolvido no VIctory Suspect 2.4.0. Usa outro? Conte como foi no [Discord](https://discord.gg/portheon).
 
 ### Como instalar
 
@@ -211,9 +211,9 @@ A mod for **GTA VI's story mode** that brings Leonida to life: real weather, tor
 ### What you need
 
 - GTA VI **1.0.2.1** on PC
-- A launcher with **VISE 0.9.5 or newer** (1.1.0 recommended)
+- Any launcher with **VISE 0.9.5 or newer** (1.1.0 recommended)
 
-Tested on VIctory Suspect 2.4.0 with VISE 1.1.0. It should work on other launchers with VISE (Vodka, Tequila, Anachronic, Kelvaroq, Coroq), but that was not tested yet.
+**Made for every launcher with VISE:** VIctory Suspect, Vodka, Tequila, Anachronic, Kelvaroq, Coroq and others. It was developed on VIctory Suspect 2.4.0. Using another one? Tell us how it went on [Discord](https://discord.gg/portheon).
 
 ### How to install
 

@@ -10,7 +10,7 @@ Mod em **Luau para o VISE** (GTA VI 1.0.2.1). Leonida é a Flórida, então tudo
 
 ## Instalação
 
-Precisa de um launcher com o **VISE 0.9.5 ou mais novo**. Foi testado no VISE 1.1.0 e no VIctory Suspect 2.4.0.
+Feito para qualquer launcher com o **VISE 0.9.5 ou mais novo**: VIctory Suspect, Vodka, Tequila, Anachronic, Kelvaroq, Coroq e outros. Foi desenvolvido no VIctory Suspect 2.4.0, com o VISE 1.1.0.
 
 1. Feche o jogo e o launcher.
 2. Descompacte o pacote em qualquer pasta, clique com o botão direito em `instalar.ps1` e escolha **Executar com o PowerShell**. Ele acha o launcher sozinho, copia só os arquivos do mod e confere um por um.
