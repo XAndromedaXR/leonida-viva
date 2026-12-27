@@ -1,0 +1,48 @@
+-- [Leonida Viva] o bar tambem vive o clima: com furacao chegando fica fechado, com temporal esvazia e, com um tornado perto, todos correm
+local LV = { t = -9.0, p = nil, e = nil }
+function LV.perigo()
+    local t = vise.time.clock()
+    if t - LV.t < 1.0 then
+        return LV.p
+    end
+    LV.t, LV.p = t, nil
+    local ok, e = pcall(vise.exports.call, "leonida.estado")
+    if not ok or type(e) ~= "table" then
+        return nil
+    end
+    LV.e = e
+    local f = tonumber(e.falta_furacao) or 999
+    if (e.furacao or "") ~= "" or (f < 24 and f > -24) then
+        LV.p = "furacao"
+    elseif (tonumber(e.tornado) or 1e6) < 1800 then
+        LV.p = "tornado"
+    elseif (tonumber(e.chuva) or 0) > 0.5 or e.tempo == "thunder" then
+        LV.p = "temporal"
+    end
+    return LV.p
+end
+function LV.gente(abrir)
+    local p = LV.perigo()
+    if p and crew then
+        for _, w in ipairs(people) do
+            take_glass(w)
+            if exists(w.ped) then
+                N("ENTITY::FREEZE_ENTITY_POSITION", "h,b->", w.ped, false)
+                if p == "tornado" then
+                    N("TASK::TASK_FLEE_COORD", "h,v3,i32,u64->", w.ped, LV.e.tx or 0, LV.e.ty or 0, floor_z, 4, "0x0")
+                else
+                    N("TASK::TASK_WANDER_STANDARD", "h,f32,i32->", w.ped, 40000.0, 0)
+                end
+            end
+        end
+        pcall(function()
+            crew:cleanup("release")
+        end)
+        crew, people, big_ben = nil, {}, nil
+        unname_jaden()
+        vise.log(TAG .. "clima: as pessoas foram embora (" .. p .. ")")
+    elseif not p and not crew and opt.guests and me.dist > 45.0 then
+        abrir()
+    end
+end
+
