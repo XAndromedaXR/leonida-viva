@@ -22,7 +22,7 @@ You need a launcher with **VISE 0.9.5 or newer**. Tested on VISE 1.1.0 and VIcto
 
 **To remove it:** run `desinstalar.ps1`. It only deletes what Leonida Viva installed.
 
-**Settings and English:** the mod starts in Portuguese. On the in-game phone, open the **Weather** app (called *Tempo*) and go to the last page, **Settings** (*Ajustes*). ↑ and ↓ choose, **A** changes. Turn on *Textos em inglês* and restart the game. You can also set `idioma = "en"` at the top of `scripts/leonida_viva.luau`.
+**Settings and English:** the mod starts in Portuguese. On the in-game phone, open the **Weather** app (called *Tempo*) and go to the last page, **Settings** (*Ajustes*). ↑ and ↓ choose, **A** changes. Turn on *Inglês (ao reabrir o jogo)* and restart the game. You can also set `idioma = "en"` at the top of `scripts/leonida_viva.luau`.
 
 ## Weather and forecast
 
